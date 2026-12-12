@@ -1,0 +1,79 @@
+:root {
+  
+  --color-ink: #141414;          
+  --color-main: #141414;         
+  --color-main-2: #3a3a3a;       
+  --color-yellow: #FFDC00;       
+  --color-yellow-hi: #FFE94D;    
+  --color-gold: #F2C200;         
+  --color-cyan: #00E5F5;         
+  --color-magenta: #F000D0;      
+  --color-accent: #FFDC00;       
+  --color-accent-2: #F2C200;
+  --color-base: #ffffff;         
+  --color-pale: #FFDC00;         
+  --color-rock: #1e1e1e;
+  --color-dim: rgb(0 0 0 / 0.45);            
+  --color-line: #c9c9c9;
+  --color-on-dark: #ffffff;
+  --color-on-dark-line: rgb(255 255 255 / 0.6);
+  --color-crack: rgb(20 20 20 / 0.85);
+  --color-red: #E8251B;          
+  --color-error: #c8312b;
+  --color-shadow: rgb(0 0 0 / 0.35);
+
+  
+  --bg-dark: linear-gradient(var(--color-dim), var(--color-dim)), var(--color-rock) url("assets/rock.webp") center / 260px repeat;
+  --bg-yellow: radial-gradient(120% 80% at 30% 35%, var(--color-yellow-hi) 0%, var(--color-yellow) 55%, var(--color-gold) 100%);
+  --bg-accent: linear-gradient(90deg, var(--color-ink) 0%, var(--color-main-2) 100%);   
+  --gold-text: linear-gradient(180deg, var(--color-yellow-hi) 0%, var(--color-yellow) 55%, var(--color-gold) 100%);
+  --hazard: repeating-linear-gradient(-45deg, var(--color-yellow) 0 14px, var(--color-ink) 14px 28px);
+
+  
+  --font-body: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", "Hiragino Sans", system-ui, sans-serif;
+  --font-head: "Dela Gothic One", "Hiragino Sans", sans-serif;
+  --font-en: "Rubik", "Dela Gothic One", sans-serif;
+  
+  --fs-min: 13px;
+  
+  --fs-base: clamp(var(--fs-min), min(2.26dvh, 3.85vw), 15px);
+  --fs-ui: max(var(--fs-min), 13px);   
+  --fs-input: 16px;                     
+  --fw-body: 700;                
+  --ls-body: 0.03em;
+  --lh-body: 1.7;
+  --lh-head: 1.15;
+
+  
+  --col: 480px;                  
+  --header-h: 56px;
+  --gutter: 22px;                
+  
+  --sp-1: 0.45em;                
+  --sp-p: calc(var(--sp-1) * 2); 
+  --sp-h: calc(var(--sp-1) * 3); 
+  --sp-g: calc(var(--sp-1) * 5); 
+  --sp-s: calc(var(--sp-1) * 8); 
+  --pad-y: 1.2em;                
+  
+  --box-py: var(--sp-1);                       
+  --box-px: max(16px, var(--sp-p));            
+  --box-py-l: var(--sp-p);                     
+  --box-px-l: max(16px, var(--sp-h));          
+  --gap-icon: clamp(16px, 1.3em, 24px);        
+  
+  --next-h: 0px;                 
+  --radius-pill: 999px;
+  --radius-s: 6px;
+  --shadow-soft: 0 0 10px 0 var(--color-shadow);
+  --shadow-column: 0 0 24px 0 var(--color-shadow);
+
+  
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --rise: 32px;                  
+  --dur-in: 520ms;
+  --ease-slam: cubic-bezier(0.2, 1.6, 0.4, 1);
+  --dur-hover: 300ms;
+}
+
+@media (max-height: 600px) { :root { --pad-y: 0.7em; } }
